@@ -1,0 +1,123 @@
+/* Main layout */
+.main {
+    background-color: #fafafa;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #e5e7eb;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #111827 !important;
+}
+
+section[data-testid="stSidebar"] label {
+    color: #374151 !important;
+    font-weight: 500;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: transparent !important;
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: #f3f4f6 !important;
+}
+
+/* Typography */
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+    color: #111827;
+}
+
+p, span, div {
+    color: #111827;
+}
+
+.small-muted {
+    color: #6b7280 !important;
+    font-size: 0.95rem;
+}
+
+/* Cards */
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 18px 20px;
+}
+
+.insight-box {
+    background: #ffffff;
+    border-left: 4px solid #2563eb;
+    border-radius: 12px;
+    padding: 18px 20px;
+    border-top: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Expander */
+details {
+    background-color: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 12px !important;
+}
+
+details summary {
+    color: #111827 !important;
+    font-weight: 500 !important;
+}
+
+/* Selectbox fix */
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 10px !important;
+}
+
+div[data-baseweb="select"] span {
+    color: #111827 !important;
+}
+
+div[data-baseweb="popover"],
+ul[role="listbox"],
+div[role="listbox"] {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+}
+
+li[role="option"],
+div[role="option"] {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+}
+
+li[role="option"]:hover,
+div[role="option"]:hover {
+    background-color: #f3f4f6 !important;
+    color: #111827 !important;
+}
+
+/* Input */
+textarea, input {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+    border-color: #d1d5db !important;
+}
+
+/* Dataframe wrapper */
+div[data-testid="stDataFrame"] {
+    border-radius: 12px;
+}

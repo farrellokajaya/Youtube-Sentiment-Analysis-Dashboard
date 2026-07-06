@@ -212,6 +212,11 @@ def train_all_scenarios(df):
 def save_model_package(model_package, path="models/sentiment_model.pkl"):
     """Menyimpan model terbaik beserta hasil evaluasi."""
     path = Path(path)
+
+    # Safety: jika folder models pernah terbuat sebagai file, hapus lalu buat folder.
+    if path.parent.exists() and not path.parent.is_dir():
+        path.parent.unlink()
+
     path.parent.mkdir(parents=True, exist_ok=True)
     joblib.dump(model_package, path)
 
@@ -219,8 +224,15 @@ def save_model_package(model_package, path="models/sentiment_model.pkl"):
 def load_model_package(path="models/sentiment_model.pkl"):
     """Memuat model yang sudah disimpan."""
     path = Path(path)
-    if not path.exists():
+
+    if path.parent.exists() and not path.parent.is_dir():
+        path.parent.unlink()
+        path.parent.mkdir(parents=True, exist_ok=True)
         return None
+
+    if not path.exists() or path.is_dir():
+        return None
+
     return joblib.load(path)
 
 
